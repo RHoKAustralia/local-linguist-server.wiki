@@ -10,13 +10,8 @@ using gem. Alternatively, you can use [RVM](http://rvm.io/) to get later
 versions of ruby, and switch between versions for testing.
 
     sudo apt-get update
-    sudo apt-get install ruby ruby-dev nodejs-legacy postgresql libpq-dev
-    # optional: postgresql-client
-    # sudo apt-get install postgresql-client
+    sudo apt-get install ruby ruby-dev ruby-bundler postgresql libpq-dev
     sudo gem update --system
-    sudo gem install rails
-
-TODO: not sure if `nodejs-legacy` is required since `therubyracer` is in the rails app bundles.
 
 ## Configure postgresql
 
